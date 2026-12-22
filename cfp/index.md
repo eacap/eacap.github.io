@@ -511,6 +511,7 @@ title: Call for Papers
 
 <h2 class="section-heading" id="guidelines-heading">Submission Guidelines</h2>
 
+- Submissions are open only to students currently enrolled in graduate programs (including ABD students). Undergraduate students are not eligible to submit papers, but are warmly welcome to attend.
 - All submissions must be in PDF format and prepared for **anonymous review**. Please ensure that neither the file name nor the document itself contains any identifying information, including the author's name or institutional affiliation.
 - All submissions must be accompanied by an abstract of approximately 150 words, to be entered in the designated field on the submission form.
 - Work published by the submission deadline will not be considered.
